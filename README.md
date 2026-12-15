@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 10 | 1 | 0 | 11 |
+| 11 | 1 | 0 | 12 |
 <!-- stats:end -->
 
 ## Problems
@@ -22,5 +22,6 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | Database | [PostgreSQL](Database/1280-students-and-examinations/solution.sql) |
 | 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | Database | [PostgreSQL](Database/1378-replace-employee-id-with-the-unique-identifier/solution.sql) |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | Database | [PostgreSQL](Database/1581-customer-who-visited-but-did-not-make-any-transactions/solution.sql) |
+| 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | Database | [PostgreSQL](Database/1683-invalid-tweets/solution.sql) |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | Database | [MySQL](Database/1757-recyclable-and-low-fat-products/solution.sql) |
 <!-- problems:end -->
