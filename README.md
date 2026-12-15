@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 9 | 1 | 0 | 10 |
+| 10 | 1 | 0 | 11 |
 <!-- stats:end -->
 
 ## Problems
@@ -16,6 +16,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 | 0570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | Database | [PostgreSQL](Database/0570-managers-with-at-least-5-direct-reports/solution.sql) |
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | Database | [MySQL](Database/0584-find-customer-referee/solution.sql) |
 | 0595 | [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | Database | [PostgreSQL](Database/0595-big-countries/solution.sql) |
+| 1075 | [Project Employees I](https://leetcode.com/problems/project-employees-i/) | Easy | Database | [PostgreSQL](Database/1075-project-employees-i/solution.sql) |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | Database | [MySQL](Database/1148-article-views-i/solution.sql) |
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | Database | [PostgreSQL](Database/1251-average-selling-price/solution.sql) |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | Database | [PostgreSQL](Database/1280-students-and-examinations/solution.sql) |
