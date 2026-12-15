@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 0 | 0 | 5 |
+| 6 | 0 | 0 | 6 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | Database | [MySQL](Database/0584-find-customer-referee/solution.sql) |
+| 0595 | [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | Database | [PostgreSQL](Database/0595-big-countries/solution.sql) |
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | Database | [PostgreSQL](Database/1251-average-selling-price/solution.sql) |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | Database | [PostgreSQL](Database/1280-students-and-examinations/solution.sql) |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | Database | [PostgreSQL](Database/1581-customer-who-visited-but-did-not-make-any-transactions/solution.sql) |
