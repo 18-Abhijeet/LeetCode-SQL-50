@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 2 | 0 | 0 | 2 |
+| 3 | 0 | 0 | 3 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,5 +13,6 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | Database | [MySQL](Database/0584-find-customer-referee/solution.sql) |
+| 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | Database | [PostgreSQL](Database/1581-customer-who-visited-but-did-not-make-any-transactions/solution.sql) |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | Database | [MySQL](Database/1757-recyclable-and-low-fat-products/solution.sql) |
 <!-- problems:end -->
