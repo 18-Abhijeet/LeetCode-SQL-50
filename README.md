@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 0 | 0 | 7 |
+| 8 | 0 | 0 | 8 |
 <!-- stats:end -->
 
 ## Problems
@@ -17,6 +17,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | Database | [MySQL](Database/1148-article-views-i/solution.sql) |
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | Database | [PostgreSQL](Database/1251-average-selling-price/solution.sql) |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | Database | [PostgreSQL](Database/1280-students-and-examinations/solution.sql) |
+| 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | Database | [PostgreSQL](Database/1378-replace-employee-id-with-the-unique-identifier/solution.sql) |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | Database | [PostgreSQL](Database/1581-customer-who-visited-but-did-not-make-any-transactions/solution.sql) |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | Database | [MySQL](Database/1757-recyclable-and-low-fat-products/solution.sql) |
 <!-- problems:end -->
