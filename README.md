@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 11 | 1 | 0 | 12 |
+| 12 | 1 | 0 | 13 |
 <!-- stats:end -->
 
 ## Problems
@@ -14,6 +14,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 |---|---|---|---|---|
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | [PostgreSQL](Database/0197-rising-temperature/solution.sql) |
 | 0570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | Database | [PostgreSQL](Database/0570-managers-with-at-least-5-direct-reports/solution.sql) |
+| 0577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | Easy | Database | [PostgreSQL](Database/0577-employee-bonus/solution.sql) |
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | Database | [MySQL](Database/0584-find-customer-referee/solution.sql) |
 | 0595 | [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | Database | [PostgreSQL](Database/0595-big-countries/solution.sql) |
 | 1075 | [Project Employees I](https://leetcode.com/problems/project-employees-i/) | Easy | Database | [PostgreSQL](Database/1075-project-employees-i/solution.sql) |
