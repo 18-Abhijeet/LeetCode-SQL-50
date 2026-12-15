@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 0 | 0 | 8 |
+| 9 | 0 | 0 | 9 |
 <!-- stats:end -->
 
 ## Problems
@@ -12,6 +12,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | [PostgreSQL](Database/0197-rising-temperature/solution.sql) |
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | Database | [MySQL](Database/0584-find-customer-referee/solution.sql) |
 | 0595 | [Big Countries](https://leetcode.com/problems/big-countries/) | Easy | Database | [PostgreSQL](Database/0595-big-countries/solution.sql) |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | Database | [MySQL](Database/1148-article-views-i/solution.sql) |
