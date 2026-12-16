@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 16 | 2 | 0 | 18 |
+| 16 | 3 | 0 | 19 |
 <!-- stats:end -->
 
 ## Problems
@@ -20,6 +20,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 | 0620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | Easy | Database | [PostgreSQL](Database/0620-not-boring-movies/solution.sql) |
 | 1075 | [Project Employees I](https://leetcode.com/problems/project-employees-i/) | Easy | Database | [PostgreSQL](Database/1075-project-employees-i/solution.sql) |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | Database | [MySQL](Database/1148-article-views-i/solution.sql) |
+| 1174 | [Immediate Food Delivery II](https://leetcode.com/problems/immediate-food-delivery-ii/) | Medium | Database | [PostgreSQL](Database/1174-immediate-food-delivery-ii/solution.sql) |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | Database | [PostgreSQL](Database/1193-monthly-transactions-i/solution.sql) |
 | 1211 | [Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/) | Easy | Database | [PostgreSQL](Database/1211-queries-quality-and-percentage/solution.sql) |
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | Database | [PostgreSQL](Database/1251-average-selling-price/solution.sql) |
