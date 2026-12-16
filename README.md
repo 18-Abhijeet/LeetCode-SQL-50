@@ -4,7 +4,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 16 | 3 | 0 | 19 |
+| 16 | 4 | 0 | 20 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode SQL 50 using PostgreSQL
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 0197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | Database | [PostgreSQL](Database/0197-rising-temperature/solution.sql) |
+| 0550 | [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | Medium | Database | [PostgreSQL](Database/0550-game-play-analysis-iv/solution.sql) |
 | 0570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | Database | [PostgreSQL](Database/0570-managers-with-at-least-5-direct-reports/solution.sql) |
 | 0577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | Easy | Database | [PostgreSQL](Database/0577-employee-bonus/solution.sql) |
 | 0584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | Database | [MySQL](Database/0584-find-customer-referee/solution.sql) |
